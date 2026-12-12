@@ -1,1 +1,6 @@
-
+v 3
+d epidemiologia - Indicadores diagnosticos a partir de una tabla 2x2
+d Calcula sensibilidad, especificidad, VPP, VPN, LR+, LR-, OR diagnostico y Youden.
+d Distribution-Date: 20261212
+f epidemiologia.ado
+f epidemiologia.sthlp
