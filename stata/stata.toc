@@ -1,1 +1,3 @@
-
+v 3
+d Herramienta epidemiologica dual (R + Stata)
+p epidemiologia
