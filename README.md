@@ -214,9 +214,7 @@ Las pruebas de R están en `tests/pruebas.R`. Los mismos escenarios se ejecutaro
 
 | Escenario | Entrada | R | Stata |
 |---|---|:---:|:---:|
-| Caso clínico común | 11, 34, 2, 294 | <img width="652" height="206" alt="image" src="https://github.com/user-attachments/assets/684b0f51-e5d9-4eca-90f4-805a352b955d" />
- | <img width="577" height="370" alt="image" src="https://github.com/user-attachments/assets/b158ac54-116e-4d93-978f-5698096f54d1" />
- |
+| Caso clínico común | 11, 34, 2, 294 | <img width="652" height="206" alt="image" src="https://github.com/user-attachments/assets/684b0f51-e5d9-4eca-90f4-805a352b955d" />| a|
 | Recuentos habituales | 80, 20, 10, 90 | [COMPLETAR] | [COMPLETAR] |
 | Un recuento igual a cero | 0, 20, 10, 90 | [COMPLETAR] | [COMPLETAR] |
 | Tabla vacía | 0, 0, 0, 0 | [COMPLETAR] | [COMPLETAR] |
