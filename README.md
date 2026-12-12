@@ -269,7 +269,12 @@ BinomCI(11, 45,  method = "wilson")   # VPP
 BinomCI(294, 296, method = "wilson")  # VPN
 ```
 
-Resultado de la comparación: [COMPLETAR: indicar si coinciden con las estimaciones de la herramienta hasta el cuarto decimal y pegar o resumir las salidas].
+Resultado de la comparación: Los resultados coinciden.
+Captura de Stata:
+<img width="715" height="737" alt="image" src="https://github.com/user-attachments/assets/7e49a172-597d-44c1-bc12-6fab6ec89639" />
+
+Captura de R:
+<img width="586" height="245" alt="image" src="https://github.com/user-attachments/assets/0c49f203-65f9-4d00-b730-f1632564c684" />
 
 ## 9. Desarrollo del proyecto y control de versiones
 
