@@ -5,7 +5,7 @@ Cálculo de indicadores de rendimiento diagnóstico y medidas de asociación a p
 
 Práctica II (Temas 9 y 10) · Software para la Gestión de Bases de Datos · Curso 2026-2027
 
-**Autores:** [COMPLETAR: nombres de los integrantes del grupo]
+**Autores:** Nayeli Márquez, Miguel Estecha, Gohan García, Alejandro Arévalo, Lidia Hernández y Miguel Casado
 
 ---
 
