@@ -212,6 +212,19 @@ La tabla es válida pero algún indicador no se puede calcular:
 
 Las pruebas de R están en `tests/pruebas.R`. Los mismos escenarios se ejecutaron en Stata.
 
+Caso clínico común (11,34,2,294):
+En R:
+<img width="652" height="206" alt="image" src="https://github.com/user-attachments/assets/684b0f51-e5d9-4eca-90f4-805a352b955d" />
+En stata:
+<img width="577" height="370" alt="image" src="https://github.com/user-attachments/assets/0f281293-6b9e-4d83-ba8b-95cbf75601f2" />
+
+Recuentos habituales (80, 20, 10, 90):
+En R:
+<img width="651" height="197" alt="image" src="https://github.com/user-attachments/assets/96ad5ec3-7170-4cea-844e-8109d27bb4b1" />
+En stata:
+<img width="567" height="341" alt="image" src="https://github.com/user-attachments/assets/9ba500d1-a126-4b12-a060-3607258759ca" />
+
+
 | Escenario | Entrada | R | Stata |
 |---|---|:---:|:---:|
 | Caso clínico común | 11, 34, 2, 294 | <img width="652" height="206" alt="image" src="https://github.com/user-attachments/assets/684b0f51-e5d9-4eca-90f4-805a352b955d" />| a|
