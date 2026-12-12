@@ -98,10 +98,10 @@ Ayuda: `help epidemiologia`
 
 | Argumento | Significado | R | Stata |
 |---|---|---|---|
-| VP | Verdaderos positivos (T+, D+) | `VP =` | 1.er argumento posicional |
-| FP | Falsos positivos (T+, D−) | `FP =` | 2.º argumento |
-| FN | Falsos negativos (T−, D+) | `FN =` | 3.er argumento |
-| VN | Verdaderos negativos (T−, D−) | `VN =` | 4.º argumento |
+| VP | Verdaderos positivos (T+, D+) | `VP = 1.er argumento posicional` | 1.er argumento posicional |
+| FP | Falsos positivos (T+, D−) | `FP = 2.º argumento` | 2.º argumento |
+| FN | Falsos negativos (T−, D+) | `FN = 3.er argumento` | 3.er argumento |
+| VN | Verdaderos negativos (T−, D−) | `VN = 4.º argumento` | 4.º argumento |
 | Nivel de confianza | Por defecto 95 % | `conf.level = 0.95` (entre 0 y 1) | `level(95)` (entre 0 y 100) |
 
 En Stata el orden es siempre **VP FP FN VN**.
