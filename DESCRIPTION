@@ -1,1 +1,9 @@
-
+Package: epidemiologia
+Type: Package
+Title: Indicadores de Rendimiento Diagnostico a Partir de una Tabla 2x2
+Version: 0.1.0
+Authors@R: person("NOMBRE", "APELLIDO", email = "correo@ejemplo.com", role = c("aut", "cre"))
+Description: Calcula sensibilidad, especificidad, valores predictivos, razones de verosimilitud, odds ratio diagnostico e indice de Youden a partir de los cuatro recuentos de una tabla de contingencia 2x2, con intervalos de confianza de Wilson y logaritmico.
+License: GPL-3
+Encoding: UTF-8
+Imports: stats
