@@ -241,7 +241,6 @@ Caso clínico común (VP = 11, FP = 34, FN = 2, VN = 294), redondeado a 4 decima
 | OR diagnóstico | 47,5588 | 10,1155 | 223,6026 | Sí |
 | Índice de Youden | 0,7425 | – | – | Sí |
 
-[COMPLETAR: si se hace una comparación automática de más escenarios, describir aquí el procedimiento y el resultado.]
 
 ### Validación con una referencia externa
 
