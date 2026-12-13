@@ -280,11 +280,41 @@ Captura de R:
 
 ## 9. Desarrollo del proyecto y control de versiones
 
-El desarrollo se gestionó con Git y GitHub. Las implementaciones de R y Stata se desarrollaron en ficheros separados dentro del mismo repositorio, con commits independientes para cada parte.
+### 9.1. Organización del trabajo
 
-- **Organización del trabajo:** [COMPLETAR: reparto de tareas entre los integrantes].
-- **Historial de commits:** consultable en la pestaña *Commits* del repositorio.
-- **Principales incidencias técnicas:** [COMPLETAR: por ejemplo, el paquete de R debe estar en la raíz del repositorio para instalarse con `install_github`; Stata no tiene valor infinito (`Inf`), por lo que se muestra en pantalla pero se almacena como `.`; la función `division_segura` fallaba con valores `NA`].
+El desarrollo del proyecto se ha planteado de forma colaborativa entre los cinco integrantes del grupo, distribuyendo las tareas en diferentes bloques de trabajo:
+
+- **Miguel Estecha:** investigación de los fundamentos estadísticos de los indicadores epidemiológicos, selección de los métodos de cálculo de los intervalos de confianza y justificación de las decisiones metodológicas.
+- **Gohan García:** desarrollo de la implementación en Stata, preparación de los archivos necesarios para su instalación y documentación del comando.
+- **Alejandro Arévalo:** diseño de los escenarios de validación, comprobación de los resultados mediante herramientas estadísticas independientes y comparación de las implementaciones de R y Stata.
+- **Lidia Hernández:** elaboración y revisión de la documentación del proyecto, organización del README y recopilación de las pruebas y evidencias de funcionamiento.
+- **Miguel Casado:** desarrollo de la implementación en R, preparación de la estructura del paquete e integración de las diferentes partes del proyecto en el repositorio de GitHub.
+
+La distribución de tareas se ha complementado con la revisión conjunta de los procedimientos estadísticos, las implementaciones y los resultados obtenidos, con el objetivo de garantizar la coherencia entre ambas herramientas.
+
+La incorporación de las modificaciones al repositorio se ha centralizado principalmente en uno de los integrantes para facilitar la integración del código y la organización de los archivos.
+
+### 9.2. Control de versiones mediante Git y GitHub
+
+Para gestionar el desarrollo del proyecto se ha utilizado Git como sistema de control de versiones y GitHub como plataforma de alojamiento y colaboración.
+
+Las modificaciones realizadas durante el desarrollo se han incorporado al repositorio mediante diferentes *commits*, permitiendo consultar la evolución del código, identificar los cambios introducidos y mantener un registro de las distintas etapas del proyecto.
+
+El repositorio contiene el código fuente de ambas implementaciones, los archivos necesarios para su instalación, la documentación y los scripts de comprobación. La separación de las implementaciones de R y Stata en diferentes directorios ha facilitado la organización y el mantenimiento del proyecto.
+
+Asimismo, el carácter público del repositorio favorece la reproducibilidad y reutilización de la herramienta, permitiendo su instalación directamente desde los respectivos entornos estadísticos.
+
+### 9.3. Principales incidencias técnicas y soluciones adoptadas
+
+Una de las principales dificultades técnicas del proyecto ha sido integrar dos lenguajes de programación diferentes en un único repositorio, garantizando que ambas implementaciones pudieran instalarse de forma independiente. Para resolver esta cuestión, se ha mantenido la estructura del paquete de R en la raíz del repositorio, mientras que los archivos correspondientes a Stata se han organizado en un directorio específico. Se han incorporado los archivos de configuración necesarios para permitir la instalación directa desde GitHub mediante `install_github()` en R y `net install` en Stata.
+
+Otra dificultad ha sido el tratamiento de las divisiones por cero y de los indicadores no definidos, especialmente cuando alguno de los recuentos de la tabla de contingencia es igual a cero. Para ello, se han incorporado comprobaciones previas y mecanismos de división segura que permiten gestionar estas situaciones sin provocar errores inesperados durante la ejecución.
+
+También ha sido necesario considerar las diferencias entre ambos lenguajes en la representación de valores no definidos e infinitos. Mientras que R permite representar estos resultados mediante `NA` e `Inf`, Stata no dispone de una representación numérica equivalente para el infinito. Por este motivo, en Stata los resultados infinitos se muestran como `Inf` por pantalla, aunque internamente se almacenan como valores faltantes (`.`). Esta diferencia se ha documentado para facilitar la interpretación de los resultados.
+
+Por otra parte, para garantizar la equivalencia numérica entre las dos implementaciones, se han utilizado las mismas expresiones matemáticas y procedimientos estadísticos para el cálculo de las estimaciones puntuales y de sus intervalos de confianza. Se ha evitado el redondeo de los resultados intermedios, manteniendo la precisión de los cálculos y aplicando el redondeo únicamente en su presentación.
+
+Finalmente, se han incorporado mecanismos de validación de los argumentos de entrada para detectar recuentos negativos, valores decimales, argumentos no numéricos, tablas vacías y niveles de confianza no válidos. Estas comprobaciones permiten proporcionar mensajes de error controlados y mantener un comportamiento coherente entre ambas implementaciones.
 
 ## 10. Referencias
 
