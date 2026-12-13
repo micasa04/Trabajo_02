@@ -5,7 +5,7 @@ Cálculo de indicadores de rendimiento diagnóstico y medidas de asociación a p
 
 Práctica II (Temas 9 y 10) · Software para la Gestión de Bases de Datos · Curso 2026-2027
 
-**Autores:** Nayeli Márquez, Miguel Estecha, Gohan García, Alejandro Arévalo, Lidia Hernández y Miguel Casado
+**Autores:** Miguel Estecha, Gohan García, Alejandro Arévalo, Lidia Hernández y Miguel Casado
 
 ---
 
@@ -210,34 +210,21 @@ La tabla es válida pero algún indicador no se puede calcular:
 
 ### 7.3. Pruebas realizadas
 
-Las pruebas de R están en `tests/pruebas.R`. Los mismos escenarios se ejecutaron en Stata.
+Las pruebas de R están en `tests/pruebas.R`. Los mismos escenarios se ejecutaron en Stata. Al realizarlas se observa que ambas plataformas presentan comportamientos equivalentes ante los distintos escenarios.
 
-Caso clínico común (11,34,2,294):
-En R:
-<img width="652" height="206" alt="image" src="https://github.com/user-attachments/assets/684b0f51-e5d9-4eca-90f4-805a352b955d" />
-
-En stata:
-<img width="577" height="370" alt="image" src="https://github.com/user-attachments/assets/0f281293-6b9e-4d83-ba8b-95cbf75601f2" />
-
-Recuentos habituales (80, 20, 10, 90):
-En R:
-<img width="651" height="197" alt="image" src="https://github.com/user-attachments/assets/96ad5ec3-7170-4cea-844e-8109d27bb4b1" />
-
-En stata:
-<img width="567" height="341" alt="image" src="https://github.com/user-attachments/assets/9ba500d1-a126-4b12-a060-3607258759ca" />
-
+Los resultados se muestran en la siguiente Tabla Resumen, donde se presentan capturas de pantalla tanto de Stata como de R, en función del comando ejecutado:
 
 | Escenario | Entrada | R | Stata |
 |---|---|:---:|:---:|
-| Caso clínico común | 11, 34, 2, 294 | <img width="652" height="206" alt="image" src="https://github.com/user-attachments/assets/684b0f51-e5d9-4eca-90f4-805a352b955d" />| a|
-| Recuentos habituales | 80, 20, 10, 90 | [COMPLETAR] | [COMPLETAR] |
-| Un recuento igual a cero | 0, 20, 10, 90 | [COMPLETAR] | [COMPLETAR] |
-| Tabla vacía | 0, 0, 0, 0 | [COMPLETAR] | [COMPLETAR] |
-| Recuento negativo | −1, 20, 10, 90 | [COMPLETAR] | [COMPLETAR] |
-| Recuento decimal | 10.5, 20, 10, 90 | [COMPLETAR] | [COMPLETAR] |
-| Argumento no numérico | "80" / abc | [COMPLETAR] | [COMPLETAR] |
-| Nivel de confianza inválido | conf.level 1.5 / level 150 | [COMPLETAR] | [COMPLETAR] |
-| Sin enfermos | 0, 20, 0, 90 | [COMPLETAR] | [COMPLETAR] |
+| Caso clínico común | 11, 34, 2, 294 | <img width="652" alt="Caso clínico R" src="https://github.com/user-attachments/assets/684b0f51-e5d9-4eca-90f4-805a352b955d" /> | <img width="473" alt="Caso clínico Stata" src="https://github.com/user-attachments/assets/92a13fe4-a4c4-45ec-8875-1080d688da17" /> |
+| Recuentos habituales | 80, 20, 10, 90 | <img width="403" height="119" alt="R_recuentos_habituales" src="https://github.com/user-attachments/assets/18d5dc72-8a82-422f-bfce-0ca15e269ba0" />| <img width="458" height="212" alt="stata_recuentos_habituales" src="https://github.com/user-attachments/assets/240f4330-f826-4cd2-9b1e-a2878c6329cc" />|
+| Un recuento igual a cero | 0, 20, 10, 90 | <img width="401" height="123" alt="R_recuento_cero" src="https://github.com/user-attachments/assets/9a062d95-7aa2-47e0-9006-8d926bdf612e" />| <img width="480" height="219" alt="stata_recuento_cero" src="https://github.com/user-attachments/assets/86fe83f1-8657-43e9-92fe-2938fe46e6fb" />|
+| Tabla vacía | 0, 0, 0, 0 | <img width="383" height="65" alt="R_tabla_vacia" src="https://github.com/user-attachments/assets/ee0daa24-095f-414d-95c2-7db2ed3a382f" />| <img width="275" height="53" alt="stata_tabla_vacia" src="https://github.com/user-attachments/assets/073c3a0b-4ce4-40a5-b3dd-989bf2221418" />|
+| Recuento negativo | −1, 20, 10, 90 | <img width="386" height="65" alt="R_recuento_negativo" src="https://github.com/user-attachments/assets/7d5f3b56-5609-4925-9e1b-7dfb53409bc1" />| <img width="353" height="50" alt="stata_recuento_negativo" src="https://github.com/user-attachments/assets/d95e73da-2658-4c07-880e-97356a0dc838" />|
+| Recuento decimal | 10.5, 20, 10, 90 | <img width="357" height="66" alt="R_recuento_decimal" src="https://github.com/user-attachments/assets/0feb9506-ec1b-4968-8adf-91438cb12ddc" />| <img width="344" height="49" alt="stata_recuento_decimal" src="https://github.com/user-attachments/assets/d89967ed-e881-4eaf-b3a7-2d91c17dc442" />|
+| Argumento no numérico | "80" / abc | <img width="383" height="63" alt="R_argumento_no_numerico" src="https://github.com/user-attachments/assets/c993f212-1fb1-4a57-83f8-ae13040492fa" />| <img width="346" height="59" alt="stata_argumento_no_numerico" src="https://github.com/user-attachments/assets/970b188e-9194-4203-8b66-5c6f27636252" />|
+| Nivel de confianza inválido | conf.level 1.5 / level 150 | <img width="497" height="71" alt="R_nivel_confianza_invalido" src="https://github.com/user-attachments/assets/c2b0ef1f-e3f4-4769-b307-dcac228089a4" />| <img width="315" height="44" alt="stata_nivel_confianza_invalido" src="https://github.com/user-attachments/assets/639c826f-36db-4359-8605-7c0a8f4644dc" />|
+| Sin enfermos | 0, 20, 0, 90 | <img width="387" height="123" alt="R_sin enfermos" src="https://github.com/user-attachments/assets/3bc6392f-b32c-483b-8945-81348195193a" />| <img width="476" height="220" alt="stata_sin_enfermos" src="https://github.com/user-attachments/assets/92ca905c-54cc-4829-8060-2b93c1d63e1d" />|
 
 ## 8. Comparación de resultados entre R y Stata
 
